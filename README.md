@@ -15,24 +15,26 @@
 
 ### ✨ Key Features
 
-* 🔍 **Real-Time Device Discovery:** Automatically scans your network and lists all connected phones, laptops, and smart devices with their IP and MAC addresses.
-* 🚀 **Bandwidth & Speed Limiter:** Set custom download and upload speed limits for specific devices to prevent lag during gaming, streaming, or work.
-* 🚫 **Instant Device Blocking:** Cut off internet access for unwanted or unauthorized devices immediately and restore it anytime.
-* ⚡ **Ultra-Lightweight Performance:** Engineered for minimal CPU and RAM usage with a clean, responsive user interface.
+- 🔍 **Real-Time Device Discovery:** Automatically scans your network and lists all connected phones, laptops, and smart devices with their IP and MAC addresses.
+- 🚀 **Bandwidth & Speed Limiter:** Set custom download and upload speed limits for specific devices to prevent lag during gaming, streaming, or work.
+- 🚫 **Instant Device Blocking:** Cut off internet access for unwanted or unauthorized devices immediately and restore it anytime.
+- ⚡ **Ultra-Lightweight Performance:** Engineered for minimal CPU and RAM usage with a clean, responsive user interface.
 
 ---
 
 ### 📥 Download & Installation
 
-1. Go to the [**Releases**](https://github.com/PhiloLuk/PLK-Net-Control/releases) page on the right side of this repository.
-2. Download the latest `PLK-Net-Control.exe` (or `.zip`) file.
-3. Extract the archive (if zipped) and **Run as Administrator** for full network control access.
+1. Install [**Npcap**](https://npcap.com/#download) on your PC (if not already installed).
+2. Go to the [**Releases**](https://github.com/PhiloLuk/PLK-Net-Control/releases) page on the right side of this repository.
+3. Download the latest `PLK-Net-Control.exe` (or `.zip`) file.
+4. Extract the archive (if zipped) and **Run as Administrator** for full network control access.
 
 ---
 
 ### 💻 System Requirements
-* **OS:** Windows 10 or Windows 11 (64-bit)
-* **Permissions:** Administrator privileges required for network packet/device management.
+- **OS:** Windows 10 or Windows 11 (64-bit)
+- **Permissions:** Administrator privileges required for network packet/device management.
+- **Recommended:** [**Npcap**](https://npcap.com/#download) — Required for network packet capture, speed limiting, and device control.
 
 ---
 
