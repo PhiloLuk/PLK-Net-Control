@@ -1,7 +1,7 @@
 # PLK Net Control 🌐⚡
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D6?style=for-the-badge&logo=windows)
-![Release](https://img.shields.io/github/v/release/PhiloLuk/PLK-Net-Control?style=for-the-badge&color=2ea44f)
+![Release](https://img.shields.io/github/v/release/PhiloLuk/PLK-Net-Control?style=for-the-badge&color=2ea44f) 
 ![License](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)
 
 **PLK Net Control** is a lightweight, high-performance Windows desktop utility that gives you full control over your local Wi-Fi and router network. Easily monitor all connected devices, limit download/upload speeds, and block unauthorized phones or PCs with a single click.
